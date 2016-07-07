@@ -2,8 +2,8 @@
 
 Repository URL: [https://github.com/rohit-p/rohitpendbhaje-Target](https://github.com/rohit-p/rohitpendbhaje-Target)
 
-1. To import the project you will need EGit plugin in Eclipse
-   download the plugin and clone and import the repository
+1. To import the project you will need EGit plugin in Eclipse.
+   Download the plugin [http://download.eclipse.org/egit/updates/](http://download.eclipse.org/egit/updates/) and clone and import the repository
 
 2. Run the class Driver.java as java application
 
